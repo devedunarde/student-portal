@@ -1,4 +1,4 @@
-#Portal
+##Portal
 
 Sistema de portal do aluno desenvolvido em Python utilizando Flask e SQLite.
 
@@ -14,7 +14,6 @@ Sistema de portal do aluno desenvolvido em Python utilizando Flask e SQLite.
 - Python
 - Flask
 - SQLite
-- HTML / CSS
 
 ## Estrutura do projeto
 
